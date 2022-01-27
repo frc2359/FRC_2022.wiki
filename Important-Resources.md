@@ -2,7 +2,7 @@
 <dl>
     <dt> <a href="https://docs.oracle.com/en/java/javase/11/docs/api/index.html"><b><u>Java API</b></u></a></dt>
     <dd>> The base Java API: basically what you need to know in order to code in Java. Knowing your way around this is <b>VERY VERY VERY</b> important.</dd>
-    <dt> <a href="https://first.wpi.edu/wpilib/allwpilib/docs/release/java/"><b><u>WPI Base API</b></u></a></dt>
+    <dt> <a href="https://first.wpi.edu/wpilib/allwpilib/docs/release/java/" target="_blank"><b><u>WPI Base API</b></u></a></dt>
     <dd>> The base API from WPILib. Knowing your way around this is <b>VERY VERY</b> important.</dd>
     <dt><a href="https://first.wpi.edu/FRC/roborio/beta/docs/java/overview-summary.html"><b><u>WPI Beta API</u></b></a></dt>
     <dd>> The WPI Docs for beta classes. We use a few of these, but testing is required to fully ensure that usage is safe</dd>

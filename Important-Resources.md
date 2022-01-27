@@ -8,6 +8,8 @@
     <dd>> The WPI Docs for beta classes. We use a few of these, but testing is required to fully ensure that usage is safe</dd>
     <dt> <a href="https://store.ctr-electronics.com/content/api/java/html/index.html" target="_blank"><b><u>CTRE Phoenix API</b></u></a></dt>
     <dd>> Contains the API for motor and sensor control commands. This is an external library that either needs to be downloaded or requires an internet connection to use.</dd>
+    <dt> <a href="https://github.com/wpilibsuite/WPILibPi" target="_blank"><b><u>WPI Raspberry Pi</b></u></a></dt>
+    <dd>> Raspberry Pi API for vision.</dd>
     
 </dl>
 <br>
